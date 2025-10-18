@@ -1,16 +1,37 @@
-# googlemap
+# Google Map Clone
 
-A new Flutter project.
+A Flutter clone of **Google Maps** featuring **real-time location tracking**, **custom markers**, and **route visualization**.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🚀 Features
+- 📍 Live GPS tracking  
+- 🗺️ Custom map markers  
+- 🧭 Route directions  
+- 🔍 Search location (coming soon)  
+- 🧰 Built with **Flutter** and **Google Maps API**
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🛠️ Tech Stack
+- Flutter (Dart)
+- Google Maps SDK
+- Geolocator
+- REST API integration
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## 📸 Screenshots (Coming Soon)
+Add screenshots of your app interface here once ready.
+
+---
+
+## 🧠 Author
+**Rana Kashif Hussain**  
+Flutter & Laravel Developer | API Specialist  
+📧 [ranakashifhussain5@gmail.com](mailto:ranakashifhussain5@gmail.com)  
+🔗 [LinkedIn](https://linkedin.com/in/rana-kashif-hussain-392a4036b) | [GitHub](https://github.com/ranakashifhussain5)
+
+---
+
+⭐ *"Great code speaks louder than words."*
